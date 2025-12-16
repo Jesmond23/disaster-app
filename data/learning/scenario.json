@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1,
+    "hazard": "Earthquake",
+    "title": "Earthquake Safety",
+    "steps": [
+      {
+        "prompt": "You feel the ground shaking suddenly. What should you do first?",
+        "options": [
+          "Run outside immediately",
+          "Drop to the ground and take cover under a sturdy table",
+          "Stand near tall furniture to support yourself"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "You are now under a table. What's the correct action?",
+        "options": [
+          "Hold onto the table legs to stay protected",
+          "Stand up to check what’s happening",
+          "Move to a window to look outside"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "The shaking intensifies. What should you avoid?",
+        "options": [
+          "Staying away from shelves and glass",
+          "Using elevators for quick evacuation",
+          "Protecting your head with your arms"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "The shaking stops. What should you do next?",
+        "options": [
+          "Evacuate using the stairs",
+          "Use the elevator to exit faster",
+          "Stay indoors indefinitely"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Outside the building, what’s the safest action?",
+        "options": [
+          "Stand near power lines",
+          "Move to open areas away from buildings",
+          "Re-enter the building to check damage"
+        ],
+        "correctIndex": 1
+      }
+    ]
+  },
+
+  {
+    "id": 2,
+    "hazard": "Flood",
+    "title": "Flood Evacuation",
+    "steps": [
+      {
+        "prompt": "Heavy rain continues and water levels outside your home start rising. What should you do first?",
+        "options": [
+          "Move to higher ground immediately",
+          "Inspect the basement",
+          "Drive across the water to avoid being stuck"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "You prepare to evacuate. What's the safest travel method?",
+        "options": [
+          "Walk through flood water if it's shallow",
+          "Avoid walking or driving through flood water",
+          "Drive slowly through any moving water"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "You reach an elevated area. What should you do next?",
+        "options": [
+          "Return home to collect valuables",
+          "Stay and monitor official updates",
+          "Go back to help others without protection"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "Authorities issue a flash flood warning. What is correct?",
+        "options": [
+          "Avoid all rivers, canals, and drains",
+          "Stand near riverbanks to observe water level",
+          "Drive across bridges over swollen waterways"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+
+  {
+    "id": 3,
+    "hazard": "Wildfire",
+    "title": "Wildfire Escape",
+    "steps": [
+      {
+        "prompt": "A wildfire alert has been issued nearby. What should you do first?",
+        "options": [
+          "Prepare an emergency kit and get ready to evacuate",
+          "Open windows for ventilation",
+          "Go outside to inspect smoke direction"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Smoke becomes heavy in your area. What’s your next step?",
+        "options": [
+          "Stay indoors and wait",
+          "Evacuate immediately following official routes",
+          "Drive toward the smoke to assess danger"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "prompt": "While evacuating, visibility becomes low. What should you do?",
+        "options": [
+          "Drive slowly with headlights and keep windows closed",
+          "Stop your car in the middle of the road",
+          "Get out and run to escape faster"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "You reach a safe zone. What is correct?",
+        "options": [
+          "Wait for emergency officials to provide updates",
+          "Return home to check the fire situation",
+          "Drive back toward danger to retrieve items"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+
+  {
+    "id": 4,
+    "hazard": "Tsunami",
+    "title": "Tsunami Response",
+    "steps": [
+      {
+        "prompt": "A strong earthquake just occurred near the coast. What should you assume?",
+        "options": [
+          "There is a tsunami risk",
+          "Everything is safe unless told otherwise",
+          "The ocean will remain calm"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "A tsunami warning is issued. What must you do?",
+        "options": [
+          "Move inland or to high ground immediately",
+          "Walk toward the beach to observe the waves",
+          "Stay near sea level but remain alert"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Sirens sound continuously. What next?",
+        "options": [
+          "Evacuate without delay",
+          "Wait for visual confirmation",
+          "Go back home to collect items"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "You reach high ground. What should you do now?",
+        "options": [
+          "Stay and wait for the official all-clear",
+          "Return home immediately",
+          "Move closer to the shoreline"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Authorities issue an all-clear. What’s correct?",
+        "options": [
+          "Return only when officials confirm safety",
+          "Rush back quickly before others",
+          "Ignore warnings and stay near the coast"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+
+  {
+    "id": 5,
+    "hazard": "Hurricane",
+    "title": "Hurricane Shelter",
+    "steps": [
+      {
+        "prompt": "A hurricane is approaching. What's the safest first action?",
+        "options": [
+          "Shelter in a small, windowless room",
+          "Go outside to check the weather",
+          "Open windows to stabilize pressure"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Winds intensify. What should you do?",
+        "options": [
+          "Stay indoors and away from windows",
+          "Check outside for damage",
+          "Record videos from your balcony"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "You hear flying debris outside. What action is correct?",
+        "options": [
+          "Move to the safest interior room",
+          "Open the front door to check",
+          "Stand near windows to observe"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "After the hurricane passes, what should you do?",
+        "options": [
+          "Wait for the official all-clear",
+          "Go outside immediately to explore",
+          "Turn on gas appliances"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+
+  {
+    "id": 6,
+    "hazard": "Landslide",
+    "title": "Landslide Danger",
+    "steps": [
+      {
+        "prompt": "Continuous heavy rainfall increases landslide risk. What should you do first?",
+        "options": [
+          "Move away from steep slopes",
+          "Stay at hillside homes",
+          "Walk near cliffs"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "You notice cracks in the soil and unusual ground movement. What’s the correct action?",
+        "options": [
+          "Evacuate immediately",
+          "Ignore it and continue",
+          "Walk toward the cracks to inspect"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "During evacuation, what should you avoid?",
+        "options": [
+          "Riverbanks and steep slopes",
+          "Flat ground away from hills",
+          "Shelters approved by authorities"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Once evacuated, what should you do?",
+        "options": [
+          "Wait for engineers to assess the area",
+          "Return immediately to check your house",
+          "Stand near slopes for updates"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  },
+
+  {
+    "id": 7,
+    "hazard":"Volcano",
+    "title": "Volcanic Eruption",
+    "steps": [
+      {
+        "prompt": "Ashfall begins near your area. What is the correct action?",
+        "options": [
+          "Wear a mask and stay indoors",
+          "Go outside without protection",
+          "Drive toward the volcano to see"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "Authorities issue an evacuation notice due to lava flow. What do you do?",
+        "options": [
+          "Evacuate immediately following routes",
+          "Ignore the notice",
+          "Drive toward the lava for photos"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "During evacuation, visibility is poor. What should you do?",
+        "options": [
+          "Drive slowly with headlights on",
+          "Stop your vehicle in the middle of the road",
+          "Get out and run"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "prompt": "You reach a safe evacuation zone. What now?",
+        "options": [
+          "Wait for official updates",
+          "Return home to check damage",
+          "Move back toward the ash cloud"
+        ],
+        "correctIndex": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,175 @@
+[
+  {
+    "id": 1,
+    "hazard": "Earthquake",
+    "linkedLessonId": 1,
+    "question": "You are indoors when the ground starts shaking. What should you do first?",
+    "options": [
+      "Run outside immediately",
+      "Drop, cover, and hold under sturdy furniture",
+      "Stand near windows to see what is happening",
+      "Get into an elevator to leave quickly"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dropping, covering, and holding under sturdy furniture protects you from falling objects. Running or standing near windows increases your risk of injury."
+  },
+  {
+    "id": 2,
+    "hazard": "Earthquake",
+    "linkedLessonId": 1,
+    "question": "The shaking has stopped and you suspect damage to the building. What is the safest action?",
+    "options": [
+      "Use the elevator to leave quickly",
+      "Stay inside and continue normal activities",
+      "Check for injuries and calmly exit using the stairs",
+      "Stand under a doorway and wait"
+    ],
+    "answerIndex": 2,
+    "explanation": "After shaking stops, check for injuries and exit the building calmly using the stairs if it may be unsafe. Avoid elevators and do not stay inside a damaged structure."
+  },
+
+  {
+    "id": 3,
+    "hazard": "Flood",
+    "linkedLessonId": 2,
+    "question": "Heavy rain has caused water to rise quickly outside your home. What should you do?",
+    "options": [
+      "Walk through the flood water to check on your neighbor",
+      "Drive your car through the moving water before it gets deeper",
+      "Move yourself and key items to higher ground or higher floors",
+      "Turn off emergency alerts and wait for the rain to stop"
+    ],
+    "answerIndex": 2,
+    "explanation": "Moving to higher ground or higher floors reduces the risk of being swept away. Walking or driving through flood water is extremely dangerous."
+  },
+  {
+    "id": 4,
+    "hazard": "Flood",
+    "linkedLessonId": 2,
+    "question": "Water is entering your ground-floor room. Which action is safest?",
+    "options": [
+      "Stay seated on the sofa and wait for updates",
+      "Unplug all appliances and continue using the room",
+      "Move to an upper floor and take essential documents in a waterproof bag",
+      "Go outside to record videos of the flooding"
+    ],
+    "answerIndex": 2,
+    "explanation": "Moving to an upper floor with essential documents in a waterproof bag keeps you safer and protects important items from water damage."
+  },
+
+  {
+    "id": 5,
+    "hazard": "Wildfire",
+    "linkedLessonId": 3,
+    "question": "A wildfire is burning near your area and you receive an evacuation order. What should you do?",
+    "options": [
+      "Stay at home and watch the fire from your window",
+      "Quickly pack a go-bag and leave immediately along the recommended route",
+      "Wait to see if the fire gets closer before doing anything",
+      "Open all windows to let the smoke out"
+    ],
+    "answerIndex": 1,
+    "explanation": "If authorities issue an evacuation order, you should leave immediately with a prepared go-bag and use the recommended route to reduce risk."
+  },
+  {
+    "id": 6,
+    "hazard": "Wildfire",
+    "linkedLessonId": 3,
+    "question": "Smoke from a nearby wildfire is affecting your home. What is the safest step?",
+    "options": [
+      "Open windows and doors to let more air in",
+      "Go outside to get a better view of the fire",
+      "Close windows and doors and stay indoors with vents shut",
+      "Start watering the roof while standing on it"
+    ],
+    "answerIndex": 2,
+    "explanation": "Closing windows, doors, and vents reduces the amount of smoke entering your home and is safer than going outside into smoky air."
+  },
+
+  {
+    "id": 7,
+    "hazard": "Storm",
+    "linkedLessonId": 4,
+    "question": "A severe storm with strong winds is approaching. What is the best preparation?",
+    "options": [
+      "Leave loose items like chairs and bins outside",
+      "Secure or bring indoors loose outdoor items such as chairs and bins",
+      "Stand near a window to watch the storm",
+      "Go for a short drive before the storm hits"
+    ],
+    "answerIndex": 1,
+    "explanation": "Securing or bringing in loose items prevents them from being picked up by the wind and causing damage or injury."
+  },
+  {
+    "id": 8,
+    "hazard": "Storm",
+    "linkedLessonId": 4,
+    "question": "Lightning and heavy rain have started. What should you avoid?",
+    "options": [
+      "Staying indoors and away from windows",
+      "Using wired electrical appliances during the storm",
+      "Charging your phone before the storm",
+      "Listening to weather updates"
+    ],
+    "answerIndex": 1,
+    "explanation": "Wired electrical appliances can carry lightning surges. It is safer to avoid using them during a lightning storm."
+  },
+
+  {
+    "id": 9,
+    "hazard": "Volcano",
+    "linkedLessonId": 5,
+    "question": "Ashfall from a volcanic eruption is affecting your town. What should you do?",
+    "options": [
+      "Wear a mask or cloth over your nose and mouth and stay indoors if possible",
+      "Go outside and breathe normally",
+      "Open all windows to clear the dust",
+      "Collect ash with bare hands and store it"
+    ],
+    "answerIndex": 0,
+    "explanation": "Wearing a mask or cloth over your nose and mouth and staying indoors helps reduce inhalation of fine volcanic ash."
+  },
+  {
+    "id": 10,
+    "hazard": "Volcano",
+    "linkedLessonId": 5,
+    "question": "You live near a river valley below an active volcano. Authorities warn of possible lahars. What is the safest action?",
+    "options": [
+      "Stay in the river valley to watch the flow",
+      "Move to higher ground away from river valleys and low-lying areas",
+      "Walk along the riverbank to take photos",
+      "Shelter in the lowest room of your house"
+    ],
+    "answerIndex": 1,
+    "explanation": "Lahars and lava flows tend to travel through river valleys and low-lying areas, so moving to higher ground is safer."
+  },
+
+  {
+    "id": 11,
+    "hazard": "General",
+    "linkedLessonId": 6,
+    "question": "You are preparing an emergency go-bag. Which item is most important to include?",
+    "options": [
+      "A large stack of magazines",
+      "Copies of important documents in a waterproof folder",
+      "Fragile decorations from your living room",
+      "Fresh ice cream"
+    ],
+    "answerIndex": 1,
+    "explanation": "Copies of important documents stored in a waterproof folder help you access identification and records after a disaster."
+  },
+  {
+    "id": 12,
+    "hazard": "General",
+    "linkedLessonId": 6,
+    "question": "How much drinking water should you ideally prepare in your go-bag?",
+    "options": [
+      "Enough for one meal",
+      "Enough for one day only",
+      "Enough for at least three days if possible",
+      "No water is needed"
+    ],
+    "answerIndex": 2,
+    "explanation": "Having enough safe drinking water for at least three days helps you cope with disruptions to normal water supply after a disaster."
+  }
+]

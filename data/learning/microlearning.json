@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "category": "Earthquake",
+    "title": "What To Do During an Earthquake",
+    "summary": "Learn the safest actions to take during seismic activity.",
+    "content": [
+      "Drop, cover, and hold under sturdy furniture.",
+      "Stay away from windows and unsecured shelves.",
+      "If outdoors, move to an open area away from buildings and power lines.",
+      "If in a vehicle, pull over and stop in a clear area until shaking stops.",
+      "After the shaking stops, check for injuries and exit the building if it is unsafe."
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Flood",
+    "title": "Flood Safety Basics",
+    "summary": "Essential tips to stay safe during flooding.",
+    "content": [
+      "Avoid walking or driving through flood water, even if it looks shallow.",
+      "Move to higher ground immediately if water levels are rising.",
+      "Switch off electricity at the main breaker if it is safe to do so.",
+      "Keep important documents and valuables in waterproof bags.",
+      "Listen to local alerts and follow evacuation instructions."
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Wildfire",
+    "title": "Staying Safe During a Wildfire",
+    "summary": "How to protect yourself when there is a wildfire nearby.",
+    "content": [
+      "Stay informed about fire location and evacuation orders.",
+      "Keep windows, doors, and vents closed to reduce smoke entering your home.",
+      "Prepare a go-bag with water, medication, documents, and essentials.",
+      "Remove flammable materials such as dry leaves and trash from around your home.",
+      "If told to evacuate, leave immediately and do not return until authorities say it is safe."
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Storm",
+    "title": "Severe Storm Preparedness",
+    "summary": "Basic protective actions during strong storms.",
+    "content": [
+      "Secure loose outdoor items like chairs, bins, and plant pots.",
+      "Stay indoors and away from windows during strong winds and lightning.",
+      "Charge phones and power banks before the storm hits.",
+      "Avoid using wired electrical appliances during lightning.",
+      "Do not drive through heavy rain or flooded roads."
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Volcano",
+    "title": "Staying Safe During Volcanic Activity",
+    "summary": "Key steps to protect yourself from ash and lava hazards.",
+    "content": [
+      "Follow evacuation orders issued by local authorities.",
+      "Avoid river valleys and low-lying areas where lava or lahars can flow.",
+      "Wear masks or cloth over your nose and mouth to reduce ash inhalation.",
+      "Keep windows and doors closed to prevent ash from entering buildings.",
+      "Protect electronics and water supplies from ash contamination where possible."
+    ]
+  },
+  {
+    "id": 6,
+    "category": "General",
+    "title": "Building an Emergency Go-Bag",
+    "summary": "A simple kit that helps in almost any disaster.",
+    "content": [
+      "Pack enough drinking water for at least three days if possible.",
+      "Include basic first aid supplies and any regular medications.",
+      "Add a flashlight, extra batteries, and a portable phone charger.",
+      "Pack copies of important documents in a waterproof folder.",
+      "Include simple non-perishable food, a change of clothes, and hygiene items."
+    ]
+  }
+]
